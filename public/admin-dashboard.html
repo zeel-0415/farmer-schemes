@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admin.css" />
+  <script type="module" src="js/admin.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      padding: 30px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #2c3e50;
+    }
+
+    h2 {
+      margin-top: 30px;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    .section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+      border-color: #2980b9;
+      outline: none;
+    }
+
+    button {
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    #applicationsList {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      max-width: 600px;
+      margin: 20px auto;
+      min-height: 80px;
+    }
+  </style>
+</head>
+<body>
+  <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+  <div class="profile-info">👨‍💼 Logged in as <span id="adminEmail">Admin</span></div>
+  <button id="logoutBtn" class="logout-btn">Logout</button>
+</header>
+
+  <h1>🌾 Admin Dashboard</h1>
+
+  <div class="section">
+    <h2>Post New Crop Info</h2>
+    <input type="text" id="cropName" placeholder="Crop Name" />
+    <input type="text" id="season" placeholder="Season" />
+    <button id="postCropBtn">Post Crop</button>
+  </div>
+
+  <div class="section">
+    <h2>Post Government Scheme</h2>
+    <input type="text" id="schemeTitle" placeholder="Scheme Title" />
+    <input type="text" id="schemeDesc" placeholder="Scheme Description" />
+    <button id="postSchemeBtn">Post Scheme</button>
+  </div>
+
+  <div class="section">
+    <h2>Approve Scheme Applications</h2>
+    <div id="applicationsList">Loading applications...</div>
+  </div>
+</body>
+</html>

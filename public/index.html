@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Scheme Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Farmer Government Aided Schemes</h2>
+    
+    <input type="text" id="email" placeholder="Email" /><br />
+    <input type="password" id="password" placeholder="Password" /><br />
+    
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+  </div>
+
+  <!-- FIXED: No more ../js/... just use relative inside public -->
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

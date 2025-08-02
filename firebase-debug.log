@@ -1,0 +1,48 @@
+[debug] [2025-08-02T18:15:54.786Z] ----------------------------------------------------------------------
+[debug] [2025-08-02T18:15:54.791Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\WOLF\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js serve
+[debug] [2025-08-02T18:15:54.791Z] CLI Version:   14.11.2
+[debug] [2025-08-02T18:15:54.791Z] Platform:      win32
+[debug] [2025-08-02T18:15:54.792Z] Node Version:  v22.14.0
+[debug] [2025-08-02T18:15:54.792Z] Time:          Sat Aug 02 2025 23:45:54 GMT+0530 (India Standard Time)
+[debug] [2025-08-02T18:15:54.792Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-02T18:15:55.166Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-02T18:15:55.167Z] > authorizing via signed-in user (pathanakil0415@gmail.com)
+[debug] [2025-08-02T18:15:55.167Z] [iam] checking project farmer-government-aided-3dce8 for permissions ["firebase.projects.get"]
+[debug] [2025-08-02T18:15:55.168Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:55.168Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:55.170Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8:testIamPermissions [none]
+[debug] [2025-08-02T18:15:55.170Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8:testIamPermissions x-goog-quota-user=projects/farmer-government-aided-3dce8
+[debug] [2025-08-02T18:15:55.170Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-02T18:15:56.729Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8:testIamPermissions 200
+[debug] [2025-08-02T18:15:56.729Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-02T18:15:56.733Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:56.733Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:56.733Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8 [none]
+[debug] [2025-08-02T18:15:57.471Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8 200
+[debug] [2025-08-02T18:15:57.472Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/farmer-government-aided-3dce8 {"projectNumber":"184145313361","projectId":"farmer-government-aided-3dce8","lifecycleState":"ACTIVE","name":"Farmer Government Aided Scheme","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T18:19:25.172243Z"}
+[info] 
+[info] === Serving from 'C:\Uni\Adv\farmer-schemes'...
+[info] 
+[debug] [2025-08-02T18:15:57.485Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:57.485Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:57.486Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/sites 
+[debug] [2025-08-02T18:15:58.790Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/sites 200
+[debug] [2025-08-02T18:15:58.790Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/sites {"sites":[{"name":"projects/farmer-government-aided-3dce8/sites/farmer-government-aided-3dce8","defaultUrl":"https://farmer-government-aided-3dce8.web.app","appId":"1:184145313361:web:dc4fe1d00945c9e1618270","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-02T18:15:58.791Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:58.792Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:58.792Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/webApps/1:184145313361:web:dc4fe1d00945c9e1618270/config [none]
+[debug] [2025-08-02T18:15:59.866Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/webApps/1:184145313361:web:dc4fe1d00945c9e1618270/config 200
+[debug] [2025-08-02T18:15:59.867Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8/webApps/1:184145313361:web:dc4fe1d00945c9e1618270/config {"projectId":"farmer-government-aided-3dce8","appId":"1:184145313361:web:dc4fe1d00945c9e1618270","databaseURL":"https://farmer-government-aided-3dce8-default-rtdb.firebaseio.com","storageBucket":"farmer-government-aided-3dce8.firebasestorage.app","apiKey":"AIzaSyAiUbRb2lxcQJNAnaBJ5CfHBDj_3gf3flw","authDomain":"farmer-government-aided-3dce8.firebaseapp.com","messagingSenderId":"184145313361","measurementId":"G-9JCC257WHG"}
+[debug] [2025-08-02T18:15:59.886Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:59.887Z] Checked if tokens are valid: true, expires at: 1754161930931
+[debug] [2025-08-02T18:15:59.888Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8 [none]
+[debug] [2025-08-02T18:16:00.543Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8 200
+[debug] [2025-08-02T18:16:00.544Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/farmer-government-aided-3dce8 {"projectId":"farmer-government-aided-3dce8","projectNumber":"184145313361","displayName":"Farmer Government Aided Scheme","name":"projects/farmer-government-aided-3dce8","resources":{"hostingSite":"farmer-government-aided-3dce8","realtimeDatabaseInstance":"farmer-government-aided-3dce8-default-rtdb"},"state":"ACTIVE","etag":"1_08892ce9-e872-4739-a020-2b4f302bbc9f"}
+[info] i  hosting[farmer-government-aided-3dce8]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] +  hosting[farmer-government-aided-3dce8]: Local server: http://localhost:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5000\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [02/Aug/2025:18:16:22 +0000] "GET / HTTP/1.1" 200 687 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [02/Aug/2025:18:16:22 +0000] \"GET / HTTP/1.1\" 200 687 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0\""}}
+[info] i  hosting: ::1 - - [02/Aug/2025:18:16:22 +0000] "GET /js/auth.js HTTP/1.1" 200 687 "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [02/Aug/2025:18:16:22 +0000] \"GET /js/auth.js HTTP/1.1\" 200 687 \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0\""}}
+[info] i  hosting: ::1 - - [02/Aug/2025:18:16:22 +0000] "GET /css/styles.css HTTP/1.1" 200 417 "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [02/Aug/2025:18:16:22 +0000] \"GET /css/styles.css HTTP/1.1\" 200 417 \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0\""}}
+[info] i  hosting: ::1 - - [02/Aug/2025:18:16:22 +0000] "GET /favicon.ico HTTP/1.1" 200 687 "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [02/Aug/2025:18:16:22 +0000] \"GET /favicon.ico HTTP/1.1\" 200 687 \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0\""}}
+[info] i  hosting: ::1 - - [02/Aug/2025:18:16:38 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 187 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [02/Aug/2025:18:16:38 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0\""}}
